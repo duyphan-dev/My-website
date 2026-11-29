@@ -82,8 +82,12 @@ article {
 
 }
 
-p, h3 {
+main p, h3 {
   margin: 8px 0;
+}
+
+main p {
+  text-align: justify;
 }
 
 #ky-nang ul {
@@ -104,3 +108,4 @@ p, h3 {
 footer{
     margin-top: 24px;
 }
+
