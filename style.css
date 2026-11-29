@@ -78,6 +78,21 @@ article {
   background-color: #fff;
 }
 
+#ky-nang ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  padding: 0;
+}
+
+#ky-nang li {
+  padding: 6px 12px;
+  border: 1px solid #ddd;
+  border-radius: 999px;
+  background-color: #e8f3f1;
+} 
+
 footer{
     margin-top: 24px;
 }
