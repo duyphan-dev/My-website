@@ -123,3 +123,9 @@ article a {
     text-decoration: none;
 }
 
+@media (max-width: 600px){
+  header{
+    padding: 24px 20px;
+  }
+}
+
