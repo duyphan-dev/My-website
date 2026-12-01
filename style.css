@@ -6,46 +6,33 @@
   --border-color: #D7C6AE;
 }
 
-
 * {
-    box-sizing: border-box;
+  box-sizing: border-box;
 }
 
-html{
-    scroll-behavior: smooth;
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-    max-width: 800px;
-    margin: 0 auto;
-    font-family: Arial, sans-serif;
-    background-color: var(--page-bg);
-    color:var(--text-color);
-    line-height: 1.6;
+  max-width: 800px;
+  margin: 0 auto;
+  font-family: Arial, sans-serif;
+  background-color: var(--page-bg);
+  color: var(--text-color);
+  line-height: 1.6;
 }
 
-main{
-    padding: 0 24px 24px;
+header {
+  margin: 0 24px;
+  padding: 32px;
+  border-bottom: solid 1px var(--border-color);
+  background-color: var(--surface-color);
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
 }
 
-header{
-    margin: 0 24px;
-    padding: 32px;
-    border-bottom: solid 1px var(--border-color);
-    background-color: var(--surface-color);
-    border-radius: 8px;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
-}
-
-h2 {
-  color: var(--accent-color);
-}
-
-section{
-    margin-bottom: 24px;
-}
-
-nav{
+nav {
   padding: 12px 24px 4px;
   display: flex;
   gap: 16px;
@@ -70,62 +57,132 @@ nav a:focus-visible {
   outline-offset: 3px;
 }
 
-/*header,
-nav,
-main,
-footer {
-  max-width: 700px;
-  margin-left: auto;
-  margin-right: auto;
-}*/
+main {
+  padding: 0 24px 24px;
+}
 
+section {
+  margin-bottom: 24px;
+}
+
+h2 {
+  color: var(--accent-color);
+}
+
+main p,
+main h3 {
+  margin: 8px 0;
+}
+
+main p {
+  text-align: left;
+}
+
+/* Kinh nghiệm, Dự án */
 article {
   padding: 4px 20px;
   border-left: 4px solid var(--accent-color);
   border-radius: 8px;
   background-color: var(--surface-color);
-
 }
 
-main p, h3 {
+article + article {
+  margin-top: 16px;
+}
+
+article ul {
   margin: 8px 0;
+  padding-left: 20px;
 }
 
-main p {
-  text-align: justify;
+article a {
+  display: inline-block;
+  padding: 8px 12px;
+  border-radius: 6px;
+  background-color: var(--accent-color);
+  color: white;
+  text-decoration: none;
 }
 
-#ky-nang ul {
+article a:focus-visible {
+  outline: 2px solid var(--accent-color);
+  outline-offset: 3px;
+}
+
+/* Kỹ năng */
+#ky-nang h3 {
+  margin: 24px 0 8px;
+  font-size: 1.05rem;
+}
+
+#ky-nang h3:first-of-type {
+  margin-top: 8px;
+}
+
+/* Kỹ năng đã có: danh sách câu dài, mỗi dòng một ý */
+.skill-list {
+  list-style: none;
+  margin: 0;
+  padding: 8px 20px;
+  background-color: var(--surface-color);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+}
+
+.skill-list li {
+  position: relative;
+  padding: 8px 0 8px 24px;
+}
+
+.skill-list li + li {
+  border-top: 1px dashed var(--border-color);
+}
+
+.skill-list li::before {
+  content: "";
+  position: absolute;
+  left: 2px;
+  top: 17px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--accent-color);
+}
+
+/* Kỹ năng đang học: nhãn ngắn dạng viên thuốc */
+.skill-tags {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
   list-style: none;
+  margin: 0;
   padding: 0;
 }
 
-#ky-nang li {
+.skill-tags li {
   padding: 6px 12px;
   border: 1px solid var(--border-color);
   border-radius: 999px;
   background-color: var(--surface-color);
-} 
-
-footer{
-    margin-top: 24px;
 }
 
-article a {
-    display: inline-block;
-    padding: 8px 12px;
-    border-radius: 6px;
-    background-color: var(--accent-color);
-    color: var(--text-color);
-    text-decoration: none;
+footer {
+  margin-top: 24px;
+  padding: 0 24px 24px;
 }
 
-@media (max-width: 600px){
-  header{
+@media (max-width: 600px) {
+  header {
     padding: 24px 20px;
   }
 }
 
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  nav a {
+    transition: none;
+  }
+}
